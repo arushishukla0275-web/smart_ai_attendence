@@ -1,0 +1,5 @@
+opencv-contrib-python
+customtkinter
+Pillow
+matplotlib
+numpy
